@@ -1,0 +1,39 @@
+{
+  "reports": [
+    {
+      "course": "computer-vision",
+      "student": "uwais",
+      "source_weeks_1_to_9": "https://docs.google.com/document/d/1fZ4-owwDrt-C-dzi3I-Dg360_wGKWqulexUL-2oGiyU/edit",
+      "tutor": "Muafi",
+      "final_cv_project": "Smile Detector"
+    },
+    {
+      "course": "computer-vision",
+      "student": "hamizan",
+      "source_weeks_1_to_9": "https://docs.google.com/document/d/1coSmyC68lf8yH8tGpvQwCucEreMp7J1FhPOc9kn6zOc/edit",
+      "tutor": "Muafi",
+      "final_cv_project": "Live Face Tracker"
+    },
+    {
+      "course": "chatbot",
+      "student": "uwais",
+      "source_weeks_1_to_9": "https://docs.google.com/document/d/18QbIX2wxCQXOKcLHZA5EHsUbwkg3gBfsV1cieJFGMxk/edit",
+      "tutor": "Tasya",
+      "final_cv_project": null
+    },
+    {
+      "course": "chatbot",
+      "student": "hamizan",
+      "source_weeks_1_to_9": "https://docs.google.com/document/d/18QbIX2wxCQXOKcLHZA5EHsUbwkg3gBfsV1cieJFGMxk/edit",
+      "tutor": "Tasya",
+      "final_cv_project": null
+    }
+  ],
+  "weeks_10_to_12": "Ringkasan materi berdasarkan repository dan konfirmasi project dari Ataka. Pengamatan siswa hanya menggunakan komentar dalam Google Docs tutor; tidak ada tambahan pengamatan pertemuan 10-12.",
+  "notes": [
+    "Nama siswa diperbaiki pada pengantar CV Uwais.",
+    "Webcam dibedakan antara satu frame, dua frame, dan live video.",
+    "Face detection bukan identifikasi orang; smile detection bukan penilaian emosi.",
+    "Sembilan preview per report diekstrak dari Google Docs sumber dan ditambahkan sebagai lampiran. Preview CV diberi keterangan sebagai demo menggunakan gambar contoh; chatbot sebagai tangkapan aplikasi dari laporan tutor."
+  ]
+}

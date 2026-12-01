@@ -1,0 +1,208 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{graphicx}
+\usepackage{parskip}
+\usepackage{needspace}
+\usepackage{tabularx}
+\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{3em}
+\setlist[enumerate]{leftmargin=1.6em,itemsep=0.8em}
+\setlist[itemize]{leftmargin=1.4em,itemsep=0.5em}
+\begin{document}
+\begin{center}
+\includegraphics[width=0.20\textwidth]{../../streamlit/study report/jago-robotika-logo-final.png}\\[0.7em]
+{\LARGE \textbf{Study Report Jago Robotika}}\\[0.8em]
+\end{center}
+\begin{tabularx}{\textwidth}{@{}l@{\quad:\quad}X@{}}
+\textbf{Kelas} & Computer Vision for Kids \\
+\textbf{Nama Siswa} & Uwais Ruzali Rustam Aziz \\
+\textbf{Nama Tutor} & Muafi, Ataka \\
+\textbf{Jumlah Pertemuan} & 12 \\
+\textbf{Bahasa} & Python \\
+\textbf{Tools} & Streamlit, Pillow, NumPy, OpenCV \\
+\textbf{Lingkungan Aplikasi} & Visual Studio Code, terminal, dan browser; Streamlit dijalankan secara lokal \\
+\end{tabularx}
+
+Program ini mengenalkan cara komputer membaca dan mengolah gambar melalui Python dan Streamlit. Materi berkembang dari piksel dan RGB, pengolahan gambar, deteksi warna dan gerakan, hingga model deteksi wajah siap pakai. Pada tiga pertemuan penutup, siswa menggabungkan teknik sebelumnya dan mengembangkan proyek pilihan Smile Detector.
+
+\smallskip
+Laporan ini merangkum materi selama 12 pertemuan. Pertemuan 1--9 berdasarkan laporan tutor Muafi, dilanjutkan oleh Ataka pada pertemuan 10--12.
+
+\begin{enumerate}
+\Needspace{6\baselineskip}
+\item \textbf{Pengenalan Computer Vision dan Image Upload}\\
+Sesi awal dibuka dengan mengenalkan cara komputer menerjemahkan visual ke dalam struktur angka. Siswa mempelajari dasar-dasar piksel, rentang intensitas warna (0-255), serta gabungan kanal Red, Green, dan Blue (RGB). Pada sesi praktik, gambar diunggah melalui antarmuka Streamlit, dibuka dengan pustaka Pillow, lalu diolah menjadi array NumPy untuk memeriksa dimensi serta kanal warnanya. Uwais menunjukkan antusiasme tinggi dengan menanyakan alasan konversi ke format RGB dan peran NumPy dalam alur pemrosesan data visual.
+
+\Needspace{6\baselineskip}
+\item \textbf{Membaca Piksel dan Pengolahan Gambar Dasar}\\
+Pembelajaran dilanjutkan dengan mengakses nilai RGB pada titik koordinat spesifik. Menggunakan modul Pixel Playground, siswa melihat langsung bagaimana manipulasi nilai array NumPy dapat mengubah visual gambar-seperti membuat efek grayscale, membalik warna (inverse), hingga menyesuaikan tingkat kecerahan. Sesi ini juga dilengkapi latihan membaca koordinat di sudut kanan bawah gambar. Uwais terus menunjukkan keaktifan dan fokus yang baik selama diskusi maupun penuntasan latihan.
+
+\Needspace{6\baselineskip}
+\item \textbf{Dasar Image Editing}\\
+Lewat modul Image Editor, siswa mempelajari empat teknik pemrosesan gambar dasar menggunakan Pillow. Fitur crop digunakan untuk memotong area tengah, resize untuk menyesuaikan skala ukuran, rotate untuk memutar posisi sebesar 90 derajat, serta flip untuk membalik tampilan secara horizontal. Antarmuka menyajikan perbandingan langsung antara gambar asli dan hasil suntingan, lengkap dengan opsi unduhan berformat PNG.
+
+\Needspace{6\baselineskip}
+\item \textbf{Warna dan Filter Gambar}\\
+Pada sesi ini, modul Image Filter Lab dimanfaatkan untuk mengamati pengaruh pengaturan brightness, contrast, blur, dan sharpen terhadap hasil visual. Dengan menggeser parameter filter, siswa dapat memahami perubahan yang terjadi pada detail gambar. Selain itu, aplikasi dapat memisahkan kanal merah, hijau, dan biru agar siswa dapat melihat peran tiap komponen warna dalam membentuk gambar utuh.
+
+\Needspace{6\baselineskip}
+\item \textbf{Menggambar dan Memberi Anotasi}\\
+Melalui modul Image Annotation Studio, siswa belajar memanfaatkan sistem koordinat piksel untuk menempatkan elemen visual seperti kotak, lingkaran, dan garis. Dimensi gambar digunakan sebagai acuan penentuan posisi, sementara warna serta ketebalan garis dapat disesuaikan lewat aplikasi. Seluruh anotasi dibuat pada salinan gambar agar tampilan aslinya tetap terjaga untuk bahan komparasi.
+
+\Needspace{6\baselineskip}
+\item \textbf{Mengenal Input Webcam}\\
+Sesi ini menandai peralihan sumber data dari berkas statis ke tangkapan kamera langsung. Aplikasi Webcam Explorer mengambil satu frame dari webcam, menampilkan versi asli serta grayscale, lalu menyajikan informasi ukuran, bentuk array, dan sampel nilai RGB pada piksel tertentu. Praktik ini mengenalkan konsep dasar frame, yaitu urutan gambar tunggal yang menyusun sebuah tayangan video.
+
+\Needspace{6\baselineskip}
+\item \textbf{Color Tracking}\\
+Pertemuan ini mengenalkan ruang warna HSV melalui aplikasi Color Tracker. Konversi dari RGB ke HSV mempermudah program dalam menyaring piksel berdasarkan rona (hue), kejenuhan (saturation), dan kecerahan (value). Proses penyaringan ini menghasilkan mask, yaitu matriks biner yang menandai piksel sesuai kriteria warna. Pada tampilan pratinjau, area di luar objek sasaran digelapkan untuk memperjelas wilayah yang berhasil terdeteksi.
+
+\Needspace{6\baselineskip}
+\item \textbf{Motion Detection}\\
+Aplikasi Motion Detector bekerja dengan membandingkan dua frame berurutan dalam format grayscale. Algoritma menghitung selisih nilai intensitas cahaya pada posisi piksel yang identik, kemudian menandai area yang mengalami perubahan di atas ambang batas. Hasil penelusuran ditampilkan dalam bentuk mask serta penanda visual pada frame kedua, mempermudah siswa mengidentifikasi pergerakan objek.
+
+\Needspace{6\baselineskip}
+\item \textbf{Pengenalan AI dan Face Detection}\\
+Materi diawali dengan pemaparan keterkaitan antara AI, machine learning, deep learning, dan computer vision melalui skema visual yang intuitif. Pada modul Face Detector, tangkapan gambar diubah ke skala abu-abu sebelum diproses oleh algoritma Haar Cascade dari OpenCV. Program kemudian memberi penanda berupa bounding box di sekitar area wajah yang terdeteksi sekaligus menghitung total wajah pada gambar.
+
+\Needspace{6\baselineskip}
+\item \textbf{Mini Project Interaktif: Filter dan Penghitung Objek}\\
+Materi menggabungkan teknik pengolahan gambar yang telah dipelajari melalui Vision Playground. Pilihan grayscale dan edge filter memperlihatkan perubahan tingkat terang serta batas objek, sedangkan Color Object Counter memanfaatkan HSV, mask warna, dan connected components untuk menghitung kelompok piksel yang saling terhubung. Ukuran area minimum digunakan untuk mengurangi objek kecil yang dianggap sebagai noise. Sesi ini menjadi bekal untuk memilih arah proyek akhir.
+
+\Needspace{6\baselineskip}
+\item \textbf{Proyek Pilihan: Pengembangan Smile Detector}\\
+Uwais memilih pengembangan Face Detector dari pertemuan kesembilan menjadi Smile Detector. Setelah wajah ditemukan dengan Haar Cascade, bagian bawah wajah dipotong sebagai area pencarian pola senyum. Model senyum siap pakai dijalankan pada area tersebut, kemudian label dan jumlah senyum ditambahkan pada hasil gambar. Materi menekankan bahwa deteksi pola senyum tidak menentukan keadaan emosi seseorang.
+
+\Needspace{6\baselineskip}
+\item \textbf{Penyelesaian dan Pengujian Proyek Akhir}\\
+Pertemuan penutup difokuskan pada kelanjutan dan penyelesaian Smile Detector. Pengembangan mengikuti struktur kode Face Detector agar siswa dapat menelusuri bagian yang ditambah, mulai dari area mulut, deteksi senyum, hingga label hasil. Pengujian diarahkan pada variasi ekspresi, pencahayaan, dan posisi wajah, serta penjelasan keterbatasan deteksi pola visual pada proyek.
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\section*{Pengamatan terhadap Siswa}
+\begin{itemize}
+\item Uwais selalu mengikuti sesi pembelajaran dengan semangat tinggi serta berpartisipasi aktif dalam sesi diskusi maupun pemecahan masalah saat praktik.
+\item Ia memiliki rasa ingin tahu yang besar terhadap logika pemrograman, sering kali mengajukan pertanyaan mendalam untuk memahami alur teknis di balik kode yang dijalankan.
+\item Untuk mengasah kemampuannya lebih jauh, Uwais disarankan untuk terus melakukan eksplorasi mandiri dengan memodifikasi parameter kode dan menganalisis dampak perubahannya pada luaran program.
+\end{itemize}
+
+\clearpage
+\section*{Lampiran Pratinjau Proyek}
+\subsection*{Pertemuan 1 - My First Computer Vision App}
+{\small Preview demo dari laporan tutor menggunakan gambar contoh.}
+
+\begin{center}
+\includegraphics[width=\linewidth,height=0.67\textheight,keepaspectratio]{assets/computer-vision-uwais-week-1.png}
+\end{center}
+
+Gambar yang diunggah beserta ukuran dan jumlah kanal RGB.
+
+
+\clearpage
+\section*{Lampiran Pratinjau Proyek}
+\subsection*{Pertemuan 2 - Pixel Playground}
+{\small Preview demo dari laporan tutor menggunakan gambar contoh.}
+
+\begin{center}
+\includegraphics[width=\linewidth,height=0.67\textheight,keepaspectratio]{assets/computer-vision-uwais-week-2.png}
+\end{center}
+
+Perbandingan gambar berwarna dan hasil grayscale.
+
+
+\clearpage
+\section*{Lampiran Pratinjau Proyek}
+\subsection*{Pertemuan 3 - Image Editor}
+{\small Preview demo dari laporan tutor menggunakan gambar contoh.}
+
+\begin{center}
+\includegraphics[width=\linewidth,height=0.67\textheight,keepaspectratio]{assets/computer-vision-uwais-week-3.png}
+\end{center}
+
+Bagian tengah gambar dipotong dan ditampilkan di samping gambar asli.
+
+
+\clearpage
+\section*{Lampiran Pratinjau Proyek}
+\subsection*{Pertemuan 4 - Image Filter Lab}
+{\small Preview demo dari laporan tutor menggunakan gambar contoh.}
+
+\begin{center}
+\includegraphics[width=\linewidth,height=0.67\textheight,keepaspectratio]{assets/computer-vision-uwais-week-4.png}
+\end{center}
+
+Perbandingan gambar asli dengan hasil saat hanya kanal merah yang ditampilkan.
+
+
+\clearpage
+\section*{Lampiran Pratinjau Proyek}
+\subsection*{Pertemuan 5 - Image Annotation Studio}
+{\small Preview demo dari laporan tutor menggunakan gambar contoh.}
+
+\begin{center}
+\includegraphics[width=\linewidth,height=0.67\textheight,keepaspectratio]{assets/computer-vision-uwais-week-5.png}
+\end{center}
+
+Kotak berwarna ditambahkan sebagai anotasi pada salinan gambar.
+
+
+\clearpage
+\section*{Lampiran Pratinjau Proyek}
+\subsection*{Pertemuan 6 - Webcam Explorer}
+{\small Preview demo dari laporan tutor menggunakan gambar contoh.}
+
+\begin{center}
+\includegraphics[width=\linewidth,height=0.67\textheight,keepaspectratio]{assets/computer-vision-uwais-week-6.png}
+\end{center}
+
+Foto contoh digunakan sebagai input webcam untuk memperlihatkan frame asli dan hasil grayscale.
+
+
+
+{\footnotesize Kredit foto contoh: potret Grace Hopper oleh James S. Davis, Arsip Foto Angkatan Laut AS, sebagaimana disebutkan dalam dokumen sumber.}
+
+\clearpage
+\section*{Lampiran Pratinjau Proyek}
+\subsection*{Pertemuan 7 - Color Tracker}
+{\small Preview demo dari laporan tutor menggunakan gambar contoh.}
+
+\begin{center}
+\includegraphics[width=\linewidth,height=0.67\textheight,keepaspectratio]{assets/computer-vision-uwais-week-7.png}
+\end{center}
+
+Warna merah disorot, titik pusatnya ditandai, dan piksel yang memenuhi kriteria ditampilkan dalam mask.
+
+
+\clearpage
+\section*{Lampiran Pratinjau Proyek}
+\subsection*{Pertemuan 8 - Motion Detector}
+{\small Preview demo dari laporan tutor menggunakan gambar contoh.}
+
+\begin{center}
+\includegraphics[width=\linewidth,height=0.67\textheight,keepaspectratio]{assets/computer-vision-uwais-week-8.png}
+\end{center}
+
+Dua frame dibandingkan untuk menyorot bagian yang berubah dan memicu alarm gerakan.
+
+
+\clearpage
+\section*{Lampiran Pratinjau Proyek}
+\subsection*{Pertemuan 9 - Face Detector}
+{\small Preview demo dari laporan tutor menggunakan gambar contoh.}
+
+\begin{center}
+\includegraphics[width=\linewidth,height=0.67\textheight,keepaspectratio]{assets/computer-vision-uwais-week-9.png}
+\end{center}
+
+Model Haar Cascade menandai wajah dengan bounding box dan menampilkan jumlah wajah yang terdeteksi.
+
+
+
+{\footnotesize Kredit foto contoh: potret Grace Hopper oleh James S. Davis, Arsip Foto Angkatan Laut AS, sebagaimana disebutkan dalam dokumen sumber.}
+
+\end{document}

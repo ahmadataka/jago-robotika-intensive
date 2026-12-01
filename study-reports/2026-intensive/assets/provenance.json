@@ -1,0 +1,384 @@
+[
+  {
+    "course": "computer-vision",
+    "who": "uwais",
+    "week": 1,
+    "heading": "My First Computer Vision App",
+    "caption": "Gambar yang diunggah beserta ukuran dan jumlah kanal RGB.",
+    "crop": {},
+    "file": "assets/computer-vision-uwais-week-1.png",
+    "source": "https://docs.google.com/document/d/1fZ4-owwDrt-C-dzi3I-Dg360_wGKWqulexUL-2oGiyU"
+  },
+  {
+    "course": "computer-vision",
+    "who": "uwais",
+    "week": 2,
+    "heading": "Pixel Playground",
+    "caption": "Perbandingan gambar berwarna dan hasil grayscale.",
+    "crop": {},
+    "file": "assets/computer-vision-uwais-week-2.png",
+    "source": "https://docs.google.com/document/d/1fZ4-owwDrt-C-dzi3I-Dg360_wGKWqulexUL-2oGiyU"
+  },
+  {
+    "course": "computer-vision",
+    "who": "uwais",
+    "week": 3,
+    "heading": "Image Editor",
+    "caption": "Bagian tengah gambar dipotong dan ditampilkan di samping gambar asli.",
+    "crop": {},
+    "file": "assets/computer-vision-uwais-week-3.png",
+    "source": "https://docs.google.com/document/d/1fZ4-owwDrt-C-dzi3I-Dg360_wGKWqulexUL-2oGiyU"
+  },
+  {
+    "course": "computer-vision",
+    "who": "uwais",
+    "week": 4,
+    "heading": "Image Filter Lab",
+    "caption": "Perbandingan gambar asli dengan hasil saat hanya kanal merah yang ditampilkan.",
+    "crop": {},
+    "file": "assets/computer-vision-uwais-week-4.png",
+    "source": "https://docs.google.com/document/d/1fZ4-owwDrt-C-dzi3I-Dg360_wGKWqulexUL-2oGiyU"
+  },
+  {
+    "course": "computer-vision",
+    "who": "uwais",
+    "week": 5,
+    "heading": "Image Annotation Studio",
+    "caption": "Kotak berwarna ditambahkan sebagai anotasi pada salinan gambar.",
+    "crop": {},
+    "file": "assets/computer-vision-uwais-week-5.png",
+    "source": "https://docs.google.com/document/d/1fZ4-owwDrt-C-dzi3I-Dg360_wGKWqulexUL-2oGiyU"
+  },
+  {
+    "course": "computer-vision",
+    "who": "uwais",
+    "week": 6,
+    "heading": "Webcam Explorer",
+    "caption": "Foto contoh digunakan sebagai input webcam untuk memperlihatkan frame asli dan hasil grayscale.",
+    "crop": {},
+    "file": "assets/computer-vision-uwais-week-6.png",
+    "source": "https://docs.google.com/document/d/1fZ4-owwDrt-C-dzi3I-Dg360_wGKWqulexUL-2oGiyU"
+  },
+  {
+    "course": "computer-vision",
+    "who": "uwais",
+    "week": 7,
+    "heading": "Color Tracker",
+    "caption": "Warna merah disorot, titik pusatnya ditandai, dan piksel yang memenuhi kriteria ditampilkan dalam mask.",
+    "crop": {},
+    "file": "assets/computer-vision-uwais-week-7.png",
+    "source": "https://docs.google.com/document/d/1fZ4-owwDrt-C-dzi3I-Dg360_wGKWqulexUL-2oGiyU"
+  },
+  {
+    "course": "computer-vision",
+    "who": "uwais",
+    "week": 8,
+    "heading": "Motion Detector",
+    "caption": "Dua frame dibandingkan untuk menyorot bagian yang berubah dan memicu alarm gerakan.",
+    "crop": {},
+    "file": "assets/computer-vision-uwais-week-8.png",
+    "source": "https://docs.google.com/document/d/1fZ4-owwDrt-C-dzi3I-Dg360_wGKWqulexUL-2oGiyU"
+  },
+  {
+    "course": "computer-vision",
+    "who": "uwais",
+    "week": 9,
+    "heading": "Face Detector",
+    "caption": "Model Haar Cascade menandai wajah dengan bounding box dan menampilkan jumlah wajah yang terdeteksi.",
+    "crop": {},
+    "file": "assets/computer-vision-uwais-week-9.png",
+    "source": "https://docs.google.com/document/d/1fZ4-owwDrt-C-dzi3I-Dg360_wGKWqulexUL-2oGiyU"
+  },
+  {
+    "course": "computer-vision",
+    "who": "hamizan",
+    "week": 1,
+    "heading": "My First Computer Vision App",
+    "caption": "Gambar yang diunggah beserta ukuran dan jumlah kanal RGB.",
+    "crop": {},
+    "file": "assets/computer-vision-hamizan-week-1.png",
+    "source": "https://docs.google.com/document/d/1coSmyC68lf8yH8tGpvQwCucEreMp7J1FhPOc9kn6zOc"
+  },
+  {
+    "course": "computer-vision",
+    "who": "hamizan",
+    "week": 2,
+    "heading": "Pixel Playground",
+    "caption": "Perbandingan gambar berwarna dan hasil grayscale.",
+    "crop": {},
+    "file": "assets/computer-vision-hamizan-week-2.png",
+    "source": "https://docs.google.com/document/d/1coSmyC68lf8yH8tGpvQwCucEreMp7J1FhPOc9kn6zOc"
+  },
+  {
+    "course": "computer-vision",
+    "who": "hamizan",
+    "week": 3,
+    "heading": "Image Editor",
+    "caption": "Bagian tengah gambar dipotong dan ditampilkan di samping gambar asli.",
+    "crop": {},
+    "file": "assets/computer-vision-hamizan-week-3.png",
+    "source": "https://docs.google.com/document/d/1coSmyC68lf8yH8tGpvQwCucEreMp7J1FhPOc9kn6zOc"
+  },
+  {
+    "course": "computer-vision",
+    "who": "hamizan",
+    "week": 4,
+    "heading": "Image Filter Lab",
+    "caption": "Perbandingan gambar asli dengan hasil saat hanya kanal merah yang ditampilkan.",
+    "crop": {},
+    "file": "assets/computer-vision-hamizan-week-4.png",
+    "source": "https://docs.google.com/document/d/1coSmyC68lf8yH8tGpvQwCucEreMp7J1FhPOc9kn6zOc"
+  },
+  {
+    "course": "computer-vision",
+    "who": "hamizan",
+    "week": 5,
+    "heading": "Image Annotation Studio",
+    "caption": "Kotak berwarna ditambahkan sebagai anotasi pada salinan gambar.",
+    "crop": {},
+    "file": "assets/computer-vision-hamizan-week-5.png",
+    "source": "https://docs.google.com/document/d/1coSmyC68lf8yH8tGpvQwCucEreMp7J1FhPOc9kn6zOc"
+  },
+  {
+    "course": "computer-vision",
+    "who": "hamizan",
+    "week": 6,
+    "heading": "Webcam Explorer",
+    "caption": "Foto contoh digunakan sebagai input webcam untuk memperlihatkan frame asli dan hasil grayscale.",
+    "crop": {},
+    "file": "assets/computer-vision-hamizan-week-6.png",
+    "source": "https://docs.google.com/document/d/1coSmyC68lf8yH8tGpvQwCucEreMp7J1FhPOc9kn6zOc"
+  },
+  {
+    "course": "computer-vision",
+    "who": "hamizan",
+    "week": 7,
+    "heading": "Color Tracker",
+    "caption": "Warna merah disorot, titik pusatnya ditandai, dan piksel yang memenuhi kriteria ditampilkan dalam mask.",
+    "crop": {},
+    "file": "assets/computer-vision-hamizan-week-7.png",
+    "source": "https://docs.google.com/document/d/1coSmyC68lf8yH8tGpvQwCucEreMp7J1FhPOc9kn6zOc"
+  },
+  {
+    "course": "computer-vision",
+    "who": "hamizan",
+    "week": 8,
+    "heading": "Motion Detector",
+    "caption": "Dua frame dibandingkan untuk menyorot bagian yang berubah dan memicu alarm gerakan.",
+    "crop": {},
+    "file": "assets/computer-vision-hamizan-week-8.png",
+    "source": "https://docs.google.com/document/d/1coSmyC68lf8yH8tGpvQwCucEreMp7J1FhPOc9kn6zOc"
+  },
+  {
+    "course": "computer-vision",
+    "who": "hamizan",
+    "week": 9,
+    "heading": "Face Detector",
+    "caption": "Model Haar Cascade menandai wajah dengan bounding box dan menampilkan jumlah wajah yang terdeteksi.",
+    "crop": {},
+    "file": "assets/computer-vision-hamizan-week-9.png",
+    "source": "https://docs.google.com/document/d/1coSmyC68lf8yH8tGpvQwCucEreMp7J1FhPOc9kn6zOc"
+  },
+  {
+    "course": "chatbot",
+    "who": "uwais",
+    "week": 1,
+    "heading": "My First Chatbot App",
+    "caption": "Peserta mulai mengenal pembuatan aplikasi interaktif menggunakan Streamlit dengan memanfaatkan berbagai widget dasar, seperti selectbox, text_input, radio, dan button. Melalui aplikasi ini, pengguna dapat memilih topik, memasukkan nama, menentukan suasana hati, serta memperoleh respons yang ditampilkan secara dinamis.",
+    "crop": {},
+    "file": "assets/chatbot-uwais-week-1.png",
+    "source": "https://docs.google.com/document/d/18QbIX2wxCQXOKcLHZA5EHsUbwkg3gBfsV1cieJFGMxk"
+  },
+  {
+    "course": "chatbot",
+    "who": "uwais",
+    "week": 2,
+    "heading": "My First Chatbot",
+    "caption": "Peserta membuat chatbot sederhana yang menerima pesan melalui input teks dan menampilkan respons menggunakan logika program dasar. Pada tahap ini, siswa mulai memahami alur interaksi antara pengguna dan chatbot, mulai dari menerima pesan hingga menghasilkan balasan.",
+    "crop": {},
+    "file": "assets/chatbot-uwais-week-2.png",
+    "source": "https://docs.google.com/document/d/18QbIX2wxCQXOKcLHZA5EHsUbwkg3gBfsV1cieJFGMxk"
+  },
+  {
+    "course": "chatbot",
+    "who": "uwais",
+    "week": 3,
+    "heading": "Rule-Based Chatbot",
+    "caption": "Chatbot mulai dikembangkan menggunakan logika percabangan kondisi untuk mengenali kata kunci tertentu dalam pesan pengguna. Melalui penerapan if-elif-else, chatbot dapat memberikan respons yang berbeda sesuai dengan kata atau frasa yang ditemukan pada input.",
+    "crop": {},
+    "file": "assets/chatbot-uwais-week-3.png",
+    "source": "https://docs.google.com/document/d/18QbIX2wxCQXOKcLHZA5EHsUbwkg3gBfsV1cieJFGMxk"
+  },
+  {
+    "course": "chatbot",
+    "who": "uwais",
+    "week": 4,
+    "heading": "Friendly Rule-Based Chatbot",
+    "caption": "Pengembangan chatbot dilanjutkan dengan menambahkan variasi respons menggunakan random.choice(). Dengan menyediakan beberapa alternatif jawaban untuk setiap kata kunci, chatbot dapat memberikan balasan yang lebih beragam sehingga interaksi terasa lebih natural.",
+    "crop": {},
+    "file": "assets/chatbot-uwais-week-4.png",
+    "source": "https://docs.google.com/document/d/18QbIX2wxCQXOKcLHZA5EHsUbwkg3gBfsV1cieJFGMxk"
+  },
+  {
+    "course": "chatbot",
+    "who": "uwais",
+    "week": 5,
+    "heading": "Chat UI Bot",
+    "caption": "Peserta mempelajari penggunaan komponen st.chat_input() dan st.chat_message() untuk membangun antarmuka percakapan yang menyerupai aplikasi pesan instan. Melalui penerapan ini, pesan pengguna dan respons chatbot dapat ditampilkan dalam format percakapan yang lebih terstruktur.",
+    "crop": {},
+    "file": "assets/chatbot-uwais-week-5.png",
+    "source": "https://docs.google.com/document/d/18QbIX2wxCQXOKcLHZA5EHsUbwkg3gBfsV1cieJFGMxk"
+  },
+  {
+    "course": "chatbot",
+    "who": "uwais",
+    "week": 6,
+    "heading": "Chatbot with Memory",
+    "caption": "Chatbot dikembangkan agar mampu menyimpan riwayat percakapan menggunakan st.session_state. Peserta mempelajari cara menyimpan pesan pengguna dan respons chatbot, menampilkan kembali seluruh riwayat percakapan, serta menambahkan fitur untuk membersihkan sesi percakapan melalui tombol Clear Chat.",
+    "crop": {
+      "offsetTop": -2.8690685e-15,
+      "offsetBottom": 0.023782942
+    },
+    "file": "assets/chatbot-uwais-week-6.png",
+    "source": "https://docs.google.com/document/d/18QbIX2wxCQXOKcLHZA5EHsUbwkg3gBfsV1cieJFGMxk"
+  },
+  {
+    "course": "chatbot",
+    "who": "uwais",
+    "week": 7,
+    "heading": "Space Explorer Chatbot",
+    "caption": "Peserta mengembangkan chatbot bertema luar angkasa dengan memanfaatkan struktur data dictionary untuk menghubungkan kata kunci dengan respons yang sesuai. Melalui proyek ini, siswa mulai mengintegrasikan konsep penyimpanan riwayat percakapan dengan sistem pencocokan kata kunci untuk menghasilkan chatbot yang dapat menjawab pertanyaan sederhana seputar luar angkasa.",
+    "crop": {
+      "offsetBottom": 0.025679331
+    },
+    "file": "assets/chatbot-uwais-week-7.png",
+    "source": "https://docs.google.com/document/d/18QbIX2wxCQXOKcLHZA5EHsUbwkg3gBfsV1cieJFGMxk"
+  },
+  {
+    "course": "chatbot",
+    "who": "uwais",
+    "week": 8,
+    "heading": "Smart Rule-Based Chatbot",
+    "caption": "Chatbot dikembangkan lebih lanjut dengan menambahkan fitur pemilihan topik dan kombinasi beberapa kata kunci dalam satu aturan respons. Peserta mempelajari penggunaan list, perulangan, serta fungsi all() untuk memastikan seluruh kata kunci yang dipersyaratkan terdapat dalam pesan pengguna. Pengembangan ini membuat chatbot mampu mengenali pertanyaan yang lebih spesifik berdasarkan topik yang dipilih.",
+    "crop": {
+      "offsetTop": 0.022502823,
+      "offsetBottom": 0.04021283
+    },
+    "file": "assets/chatbot-uwais-week-8.png",
+    "source": "https://docs.google.com/document/d/18QbIX2wxCQXOKcLHZA5EHsUbwkg3gBfsV1cieJFGMxk"
+  },
+  {
+    "course": "chatbot",
+    "who": "uwais",
+    "week": 9,
+    "heading": "Testing and Improving Rule-Based Chatbot",
+    "caption": "Melakukan pengujian terhadap chatbot yang telah dikembangkan dengan mencoba berbagai variasi pertanyaan untuk mengevaluasi kesesuaian respons. Pertanyaan yang belum dikenali dicatat melalui fitur Catatan Pengujian sebagai bahan evaluasi, sehingga aturan dan respons chatbot dapat diperbaiki sebelum aplikasi dipresentasikan.",
+    "crop": {
+      "offsetTop": 0.02064439,
+      "offsetBottom": 0.03558487
+    },
+    "file": "assets/chatbot-uwais-week-9.png",
+    "source": "https://docs.google.com/document/d/18QbIX2wxCQXOKcLHZA5EHsUbwkg3gBfsV1cieJFGMxk"
+  },
+  {
+    "course": "chatbot",
+    "who": "hamizan",
+    "week": 1,
+    "heading": "My First Chatbot App",
+    "caption": "Peserta mulai mengenal pembuatan aplikasi interaktif menggunakan Streamlit dengan memanfaatkan berbagai widget dasar, seperti selectbox, text_input, radio, dan button. Melalui aplikasi ini, pengguna dapat memilih topik, memasukkan nama, menentukan suasana hati, serta memperoleh respons yang ditampilkan secara dinamis.",
+    "crop": {},
+    "file": "assets/chatbot-hamizan-week-1.png",
+    "source": "https://docs.google.com/document/d/18QbIX2wxCQXOKcLHZA5EHsUbwkg3gBfsV1cieJFGMxk"
+  },
+  {
+    "course": "chatbot",
+    "who": "hamizan",
+    "week": 2,
+    "heading": "My First Chatbot",
+    "caption": "Peserta membuat chatbot sederhana yang menerima pesan melalui input teks dan menampilkan respons menggunakan logika program dasar. Pada tahap ini, siswa mulai memahami alur interaksi antara pengguna dan chatbot, mulai dari menerima pesan hingga menghasilkan balasan.",
+    "crop": {},
+    "file": "assets/chatbot-hamizan-week-2.png",
+    "source": "https://docs.google.com/document/d/18QbIX2wxCQXOKcLHZA5EHsUbwkg3gBfsV1cieJFGMxk"
+  },
+  {
+    "course": "chatbot",
+    "who": "hamizan",
+    "week": 3,
+    "heading": "Rule-Based Chatbot",
+    "caption": "Chatbot mulai dikembangkan menggunakan logika percabangan kondisi untuk mengenali kata kunci tertentu dalam pesan pengguna. Melalui penerapan if-elif-else, chatbot dapat memberikan respons yang berbeda sesuai dengan kata atau frasa yang ditemukan pada input.",
+    "crop": {},
+    "file": "assets/chatbot-hamizan-week-3.png",
+    "source": "https://docs.google.com/document/d/18QbIX2wxCQXOKcLHZA5EHsUbwkg3gBfsV1cieJFGMxk"
+  },
+  {
+    "course": "chatbot",
+    "who": "hamizan",
+    "week": 4,
+    "heading": "Friendly Rule-Based Chatbot",
+    "caption": "Pengembangan chatbot dilanjutkan dengan menambahkan variasi respons menggunakan random.choice(). Dengan menyediakan beberapa alternatif jawaban untuk setiap kata kunci, chatbot dapat memberikan balasan yang lebih beragam sehingga interaksi terasa lebih natural.",
+    "crop": {},
+    "file": "assets/chatbot-hamizan-week-4.png",
+    "source": "https://docs.google.com/document/d/18QbIX2wxCQXOKcLHZA5EHsUbwkg3gBfsV1cieJFGMxk"
+  },
+  {
+    "course": "chatbot",
+    "who": "hamizan",
+    "week": 5,
+    "heading": "Chat UI Bot",
+    "caption": "Peserta mempelajari penggunaan komponen st.chat_input() dan st.chat_message() untuk membangun antarmuka percakapan yang menyerupai aplikasi pesan instan. Melalui penerapan ini, pesan pengguna dan respons chatbot dapat ditampilkan dalam format percakapan yang lebih terstruktur.",
+    "crop": {},
+    "file": "assets/chatbot-hamizan-week-5.png",
+    "source": "https://docs.google.com/document/d/18QbIX2wxCQXOKcLHZA5EHsUbwkg3gBfsV1cieJFGMxk"
+  },
+  {
+    "course": "chatbot",
+    "who": "hamizan",
+    "week": 6,
+    "heading": "Chatbot with Memory",
+    "caption": "Chatbot dikembangkan agar mampu menyimpan riwayat percakapan menggunakan st.session_state. Peserta mempelajari cara menyimpan pesan pengguna dan respons chatbot, menampilkan kembali seluruh riwayat percakapan, serta menambahkan fitur untuk membersihkan sesi percakapan melalui tombol Clear Chat.",
+    "crop": {
+      "offsetTop": -2.8690685e-15,
+      "offsetBottom": 0.023782942
+    },
+    "file": "assets/chatbot-hamizan-week-6.png",
+    "source": "https://docs.google.com/document/d/18QbIX2wxCQXOKcLHZA5EHsUbwkg3gBfsV1cieJFGMxk"
+  },
+  {
+    "course": "chatbot",
+    "who": "hamizan",
+    "week": 7,
+    "heading": "Space Explorer Chatbot",
+    "caption": "Peserta mengembangkan chatbot bertema luar angkasa dengan memanfaatkan struktur data dictionary untuk menghubungkan kata kunci dengan respons yang sesuai. Melalui proyek ini, siswa mulai mengintegrasikan konsep penyimpanan riwayat percakapan dengan sistem pencocokan kata kunci untuk menghasilkan chatbot yang dapat menjawab pertanyaan sederhana seputar luar angkasa.",
+    "crop": {
+      "offsetBottom": 0.025679331
+    },
+    "file": "assets/chatbot-hamizan-week-7.png",
+    "source": "https://docs.google.com/document/d/18QbIX2wxCQXOKcLHZA5EHsUbwkg3gBfsV1cieJFGMxk"
+  },
+  {
+    "course": "chatbot",
+    "who": "hamizan",
+    "week": 8,
+    "heading": "Smart Rule-Based Chatbot",
+    "caption": "Chatbot dikembangkan lebih lanjut dengan menambahkan fitur pemilihan topik dan kombinasi beberapa kata kunci dalam satu aturan respons. Peserta mempelajari penggunaan list, perulangan, serta fungsi all() untuk memastikan seluruh kata kunci yang dipersyaratkan terdapat dalam pesan pengguna. Pengembangan ini membuat chatbot mampu mengenali pertanyaan yang lebih spesifik berdasarkan topik yang dipilih.",
+    "crop": {
+      "offsetTop": 0.022502823,
+      "offsetBottom": 0.04021283
+    },
+    "file": "assets/chatbot-hamizan-week-8.png",
+    "source": "https://docs.google.com/document/d/18QbIX2wxCQXOKcLHZA5EHsUbwkg3gBfsV1cieJFGMxk"
+  },
+  {
+    "course": "chatbot",
+    "who": "hamizan",
+    "week": 9,
+    "heading": "Testing and Improving Rule-Based Chatbot",
+    "caption": "Melakukan pengujian terhadap chatbot yang telah dikembangkan dengan mencoba berbagai variasi pertanyaan untuk mengevaluasi kesesuaian respons. Pertanyaan yang belum dikenali dicatat melalui fitur Catatan Pengujian sebagai bahan evaluasi, sehingga aturan dan respons chatbot dapat diperbaiki sebelum aplikasi dipresentasikan.",
+    "crop": {
+      "offsetTop": 0.02064439,
+      "offsetBottom": 0.03558487
+    },
+    "file": "assets/chatbot-hamizan-week-9.png",
+    "source": "https://docs.google.com/document/d/18QbIX2wxCQXOKcLHZA5EHsUbwkg3gBfsV1cieJFGMxk"
+  }
+]

@@ -1,0 +1,202 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{graphicx}
+\usepackage{parskip}
+\usepackage{needspace}
+\usepackage{tabularx}
+\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{3em}
+\setlist[enumerate]{leftmargin=1.6em,itemsep=0.8em}
+\setlist[itemize]{leftmargin=1.4em,itemsep=0.5em}
+\begin{document}
+\begin{center}
+\includegraphics[width=0.20\textwidth]{../../streamlit/study report/jago-robotika-logo-final.png}\\[0.7em]
+{\LARGE \textbf{Study Report Jago Robotika}}\\[0.8em]
+\end{center}
+\begin{tabularx}{\textwidth}{@{}l@{\quad:\quad}X@{}}
+\textbf{Kelas} & Chatbot AI with Streamlit, Python, and Gemini \\
+\textbf{Nama Siswa} & Uwais Ruzali Rustam Aziz \\
+\textbf{Nama Tutor} & Tasya, Ataka \\
+\textbf{Jumlah Pertemuan} & 12 \\
+\textbf{Bahasa} & Python \\
+\textbf{Tools} & Streamlit, Google Gemini API (google-genai) \\
+\textbf{Lingkungan Aplikasi} & Visual Studio Code, terminal, dan browser; Streamlit dijalankan secara lokal \\
+\end{tabularx}
+
+Program ini membangun keterampilan pembuatan chatbot secara bertahap, mulai dari input dan respons sederhana, pencocokan kata kunci, antarmuka chat, serta penyimpanan riwayat percakapan. Tiga pertemuan penutup memperkenalkan prompt dan API, integrasi Gemini, serta pengembangan AI chatbot dengan konteks percakapan.
+
+\smallskip
+Laporan ini merangkum materi selama 12 pertemuan. Pertemuan 1--9 berdasarkan laporan tutor Tasya, dilanjutkan oleh Ataka pada pertemuan 10--12.
+
+\begin{enumerate}
+\Needspace{6\baselineskip}
+\item \textbf{Pengenalan Streamlit dan Persiapan Proyek Chatbot}\\
+Sesi awal dibuka dengan mengulas kembali dasar penggunaan Streamlit sebagai framework Python untuk membangun aplikasi web interaktif. Siswa menyiapkan file app.py, menjalankan aplikasi melalui terminal, serta menggunakan elemen dasar seperti st.title(), st.write(), dan st.text() untuk menampilkan konten. Materi ini menghubungkan kembali pengalaman dari kelas Streamlit Python sebelumnya dan menjadi landasan untuk mengembangkan aplikasi chatbot pada pertemuan berikutnya.
+
+\Needspace{6\baselineskip}
+\item \textbf{Menyusun Alur Percakapan Sederhana}\\
+Memasuki sesi kedua, siswa mulai menyusun alur percakapan sederhana dengan menerima pesan pengguna, memeriksa input, dan menampilkan jawaban melalui program Python. Pada tahap ini chatbot belum menggunakan kecerdasan buatan; respons yang diberikan masih ditentukan oleh logika yang ditulis langsung di dalam kode. Latihan ini memperkenalkan hubungan antara input, proses, dan output dalam sebuah aplikasi percakapan.
+
+\Needspace{6\baselineskip}
+\item \textbf{Pengenalan Keyword dan Rule-Based Chatbot}\\
+Pembelajaran dilanjutkan dengan mengenali kata kunci dari pesan pengguna. Siswa memanfaatkan operasi string, seperti lower() dan strip(), agar input lebih mudah diperiksa, kemudian menggunakan percabangan if, elif, dan else untuk menentukan respons. Dari latihan ini, siswa memahami konsep rule-based chatbot, yaitu chatbot yang menjawab berdasarkan aturan dan kata kunci yang telah disiapkan, termasuk respons cadangan ketika pertanyaan belum dikenali.
+
+\Needspace{6\baselineskip}
+\item \textbf{Variasi Jawaban dan Pengembangan Logika}\\
+Pada pertemuan ini, siswa mengembangkan variasi jawaban agar chatbot tidak selalu memberikan respons yang sama. Fungsi random.choice() digunakan untuk memilih salah satu jawaban dari beberapa alternatif, sedangkan operator or dan percabangan bertingkat membantu menangani variasi kata kunci dan kondisi. Materi ini juga melatih siswa menyusun urutan aturan agar respons yang dipilih tetap sesuai dengan isi pesan.
+
+\Needspace{6\baselineskip}
+\item \textbf{Membangun Antarmuka Chat}\\
+Setelah logika dasar terbentuk, pembelajaran beralih pada tampilan percakapan. Siswa memanfaatkan st.chat\_input() untuk menerima pesan dan st.chat\_message() untuk menampilkan pesan pengguna serta balasan chatbot dalam format chat. Dengan tampilan ini, interaksi menjadi lebih menyerupai aplikasi percakapan yang umum digunakan. Pada tahap awal, pesan ditampilkan ketika dikirim, tetapi belum disimpan sebagai riwayat percakapan.
+
+\Needspace{6\baselineskip}
+\item \textbf{Menyimpan Riwayat Percakapan}\\
+Pertemuan ini memperkenalkan st.session\_state sebagai sarana menyimpan data sementara selama aplikasi berjalan. Siswa menyimpan pesan pengguna dan respons chatbot ke dalam daftar riwayat, kemudian menampilkannya kembali melalui perulangan. Tombol Clear Chat ditambahkan agar pengguna dapat menghapus percakapan dan memulai sesi baru. Melalui praktik ini, siswa memahami bagaimana session state membantu menjaga data interaksi ketika Streamlit menjalankan ulang aplikasi.
+
+\Needspace{6\baselineskip}
+\item \textbf{Mini Project Chatbot Berdasarkan Topik}\\
+Memasuki mini project, siswa mulai mengembangkan chatbot dengan tema khusus. Kata kunci dan respons disusun dalam dictionary sehingga kumpulan aturan lebih terstruktur dan mudah ditambahkan. Program memeriksa pesan pengguna untuk menemukan keyword yang sesuai, lalu menampilkan jawaban berdasarkan topik yang telah ditentukan. Proyek ini menggabungkan pemrosesan teks, struktur data, percabangan, dan riwayat chat ke dalam satu aplikasi sederhana.
+
+\Needspace{6\baselineskip}
+\item \textbf{Mengembangkan Smart Rule-Based Chatbot}\\
+Chatbot kemudian dikembangkan agar dapat mengenali pertanyaan yang memuat lebih dari satu kata kunci. Siswa menambahkan pilihan topik melalui sidebar dan menyusun aturan yang terdiri dari kombinasi keyword serta respons. Fungsi all() digunakan untuk memeriksa apakah seluruh keyword dalam suatu aturan terdapat pada pesan pengguna. Siswa juga mempelajari pentingnya menempatkan aturan yang lebih spesifik sebelum aturan umum agar program tidak lebih dahulu memilih respons yang terlalu luas.
+
+\Needspace{6\baselineskip}
+\item \textbf{Pengujian, Perbaikan, dan Presentasi Chatbot}\\
+Pada sesi kesembilan, siswa melakukan pengujian terhadap chatbot dengan mencoba beragam pertanyaan, termasuk pertanyaan yang belum tercakup dalam aturan. Program dikembangkan untuk mencatat input yang belum dikenali, menampilkan jumlah serta daftar catatan pengujian, dan menyediakan fitur untuk menghapus catatan tersebut. Siswa juga meninjau kemampuan dan keterbatasan chatbot melalui informasi pada sidebar. Kegiatan ini melatih siswa mengevaluasi respons, menemukan aturan yang perlu diperbaiki, dan mendemonstrasikan hasil proyek sebelum memasuki materi AI pada sesi berikutnya.
+
+\Needspace{6\baselineskip}
+\item \textbf{Persiapan AI Chatbot: Prompt, API, dan Safety}\\
+Siswa mengenal perbedaan chatbot berbasis aturan dan chatbot AI melalui AI Request Simulator. Aplikasi menyusun prompt dari peran, tugas, format jawaban, dan pertanyaan pengguna, kemudian menampilkan contoh request dan response. Pada tahap ini proses masih berupa simulasi lokal. Materi juga membahas kehati-hatian dalam mengirim data pribadi dan pentingnya memeriksa kembali informasi yang dihasilkan AI.
+
+\Needspace{6\baselineskip}
+\item \textbf{Integrasi Gemini dengan Streamlit}\\
+Pembelajaran dilanjutkan dengan penggunaan library google-genai untuk menghubungkan aplikasi ke Gemini. API key dibaca dari Streamlit Secrets, client dibuat untuk mengirim prompt melalui API, dan teks response ditampilkan pada aplikasi. Pemilihan peran membantu mengarahkan gaya jawaban, sementara penanganan error memperkenalkan kendala koneksi, izin akses, model, dan kuota layanan. Sesi ini menjembatani simulasi pada pertemuan sebelumnya dengan layanan AI sungguhan.
+
+\Needspace{6\baselineskip}
+\item \textbf{Proyek Akhir: AI Chatbot dengan Riwayat Percakapan}\\
+Sesi penutup menggabungkan integrasi Gemini dengan antarmuka chat dan penyimpanan riwayat menggunakan session state. Pesan sebelumnya disusun dalam format user dan model sebagai konteks untuk pertanyaan lanjutan. Pengembangan juga mencakup penyesuaian tema atau peran chatbot serta fitur penghapusan percakapan. Kegiatan diarahkan pada penyelesaian, pengujian alur percakapan, dan penjelasan cara kerja proyek akhir.
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\section*{Pengamatan terhadap Siswa}
+\begin{itemize}
+\item Uwais mengikuti setiap sesi pembelajaran dengan antusias dan menunjukkan partisipasi aktif selama kelas. Ia terlibat dalam diskusi maupun kegiatan praktik, serta bersedia mengambil kesempatan untuk menjadi presenter pertama pada sesi presentasi. Hal ini menunjukkan keterlibatannya yang baik selama proses pembelajaran.
+\item Pemahaman Uwais terhadap materi tergolong sangat baik. Ia mampu mengikuti penjelasan dan menerapkan setiap tahapan pembuatan chatbot dengan lancar. Pengalaman dari kelas Streamlit Python sebelumnya juga menjadi bekal yang membantu Uwais dalam memahami penggunaan berbagai widget, pengaturan tampilan, serta alur kerja aplikasi ketika dikembangkan menjadi chatbot.
+\item Untuk mengasah kemampuannya lebih jauh, Uwais disarankan untuk terus mengeksplorasi variasi keyword dan respons, serta mencoba berbagai susunan pertanyaan saat menguji chatbot. Selain itu, latihan menjelaskan alur program dan alasan di balik aturan yang digunakan dapat semakin memperkuat pemahaman konsep serta kemampuan komunikasinya saat mempresentasikan hasil proyek.
+\end{itemize}
+
+\clearpage
+\section*{Lampiran Pratinjau Proyek}
+\subsection*{Pertemuan 1 - My First Chatbot App}
+{\small Tangkapan aplikasi dari lampiran laporan tutor.}
+
+\begin{center}
+\includegraphics[width=\linewidth,height=0.67\textheight,keepaspectratio]{assets/chatbot-uwais-week-1.png}
+\end{center}
+
+Widget dasar Streamlit menerima pilihan topik, nama, dan suasana hati, lalu menampilkan respons interaktif.
+
+
+\clearpage
+\section*{Lampiran Pratinjau Proyek}
+\subsection*{Pertemuan 2 - My First Chatbot}
+{\small Tangkapan aplikasi dari lampiran laporan tutor.}
+
+\begin{center}
+\includegraphics[width=\linewidth,height=0.67\textheight,keepaspectratio]{assets/chatbot-uwais-week-2.png}
+\end{center}
+
+Input pesan pengguna diproses oleh logika program untuk menghasilkan balasan sederhana.
+
+
+\clearpage
+\section*{Lampiran Pratinjau Proyek}
+\subsection*{Pertemuan 3 - Rule-Based Chatbot}
+{\small Tangkapan aplikasi dari lampiran laporan tutor.}
+
+\begin{center}
+\includegraphics[width=\linewidth,height=0.67\textheight,keepaspectratio]{assets/chatbot-uwais-week-3.png}
+\end{center}
+
+Percabangan if-elif-else menghubungkan kata kunci dalam pesan dengan respons yang sesuai.
+
+
+\clearpage
+\section*{Lampiran Pratinjau Proyek}
+\subsection*{Pertemuan 4 - Friendly Rule-Based Chatbot}
+{\small Tangkapan aplikasi dari lampiran laporan tutor.}
+
+\begin{center}
+\includegraphics[width=\linewidth,height=0.67\textheight,keepaspectratio]{assets/chatbot-uwais-week-4.png}
+\end{center}
+
+random.choice() memilih satu dari beberapa alternatif respons untuk kata kunci yang sama.
+
+
+\clearpage
+\section*{Lampiran Pratinjau Proyek}
+\subsection*{Pertemuan 5 - Chat UI Bot}
+{\small Tangkapan aplikasi dari lampiran laporan tutor.}
+
+\begin{center}
+\includegraphics[width=\linewidth,height=0.67\textheight,keepaspectratio]{assets/chatbot-uwais-week-5.png}
+\end{center}
+
+st.chat\_input() dan st.chat\_message() menyajikan input dan balasan dalam antarmuka percakapan.
+
+
+\clearpage
+\section*{Lampiran Pratinjau Proyek}
+\subsection*{Pertemuan 6 - Chatbot with Memory}
+{\small Tangkapan aplikasi dari lampiran laporan tutor.}
+
+\begin{center}
+\includegraphics[width=\linewidth,height=0.67\textheight,keepaspectratio]{assets/chatbot-uwais-week-6.png}
+\end{center}
+
+st.session\_state menyimpan riwayat percakapan; Clear Chat menghapus riwayat untuk memulai kembali.
+
+
+\clearpage
+\section*{Lampiran Pratinjau Proyek}
+\subsection*{Pertemuan 7 - Space Explorer Chatbot}
+{\small Tangkapan aplikasi dari lampiran laporan tutor.}
+
+\begin{center}
+\includegraphics[width=\linewidth,height=0.67\textheight,keepaspectratio]{assets/chatbot-uwais-week-7.png}
+\end{center}
+
+Dictionary menghubungkan kata kunci bertema luar angkasa dengan jawaban dan riwayat chat.
+
+
+\clearpage
+\section*{Lampiran Pratinjau Proyek}
+\subsection*{Pertemuan 8 - Smart Rule-Based Chatbot}
+{\small Tangkapan aplikasi dari lampiran laporan tutor.}
+
+\begin{center}
+\includegraphics[width=\linewidth,height=0.67\textheight,keepaspectratio]{assets/chatbot-uwais-week-8.png}
+\end{center}
+
+Pilihan topik dan kombinasi keyword memakai all() untuk memilih respons yang lebih spesifik.
+
+
+\clearpage
+\section*{Lampiran Pratinjau Proyek}
+\subsection*{Pertemuan 9 - Testing and Improving Rule-Based Chatbot}
+{\small Tangkapan aplikasi dari lampiran laporan tutor.}
+
+\begin{center}
+\includegraphics[width=\linewidth,height=0.67\textheight,keepaspectratio]{assets/chatbot-uwais-week-9.png}
+\end{center}
+
+Pertanyaan yang belum dikenali masuk ke Catatan Pengujian untuk membantu perbaikan aturan chatbot.
+
+
+\end{document}
